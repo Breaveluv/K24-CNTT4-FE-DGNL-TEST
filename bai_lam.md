@@ -1,7 +1,7 @@
 # BÀI LÀM – ĐÁNH GIÁ NĂNG LỰC FRONTEND (K24)
 
 - **Mã đề:** 01
-- **Họ tên:**
+- **Họ tên:**Nguyễn Việt Nam
 - **Lớp:** K24-CNTT4
 - **Link repository:** https://github.com/Breaveluv/K24-CNTT4-FE-DGNL-TEST
 - **Hệ điều hành (Windows/macOS):** Windows
