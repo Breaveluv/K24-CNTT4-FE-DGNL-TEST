@@ -5,7 +5,7 @@
 - **Lớp:** K24-CNTT4
 - **Link repository:** https://github.com/Breaveluv/K24-CNTT4-FE-DGNL-TEST
 - **Hệ điều hành (Windows/macOS):** Windows
-- **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):**
+- **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):** `6b790a7 Hoan thanh P1 va P2 - OfficeMart Admin (Muc 4.1, 4.2, 4.3)`
 - **Phiên bản Node.js (gõ `node -v`):** v22.18.0
 
 ## 4.1. Giao diện danh sách sản phẩm
